@@ -7,9 +7,7 @@ on:
   
   pull_request_target:
     types: [opened, reopened, synchronize]
-    branches: [ main ]
-
-  workflow_dispatch: {}
+    branches: [ main ]ope
   
   workflow_dispatch: {}
 
@@ -24,6 +22,7 @@ jobs:
         with:
           filters: |
             src:
+            - .github/**
             - demo1/**
             - build.gradle.kts
             - settings.gradle.kts
